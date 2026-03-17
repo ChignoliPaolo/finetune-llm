@@ -132,3 +132,6 @@ This project is released under the [MIT License](LICENSE).
 ## Author
 
 Built as a portfolio project to demonstrate practical LLM fine-tuning on consumer hardware.
+
+Paolo Chignoli
+
